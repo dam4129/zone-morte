@@ -1,0 +1,8 @@
+# L'exe est distribué via les Releases GitHub, pas commité dans le dépôt
+*.exe
+
+# Artefacts de compilation
+*.pdb
+*.obj
+bin/
+obj/
